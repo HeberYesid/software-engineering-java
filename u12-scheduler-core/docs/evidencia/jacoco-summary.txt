@@ -1,0 +1,4 @@
+Cobertura dominio U12Post1
+Instruction coverage: 96.4% (1178/1222)
+Branch coverage: 83.64% (92/110)
+Line coverage: 94.53% (242/256)

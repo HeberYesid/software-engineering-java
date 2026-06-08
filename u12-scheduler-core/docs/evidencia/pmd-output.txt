@@ -1,0 +1,25 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------< co.edu.unbosque:algorithms-daza-post1-u12 >--------------
+[INFO] Building algorithms-daza-post1-u12 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> pmd:3.21.2:check (default-cli) > :pmd @ algorithms-daza-post1-u12 >>>
+[INFO] 
+[INFO] --- pmd:3.21.2:pmd (pmd) @ algorithms-daza-post1-u12 ---
+[INFO] PMD version: 6.55.0
+[INFO] Rendering content with org.apache.maven.skins:maven-default-skin:jar:1.3 skin.
+[INFO] 
+[INFO] <<< pmd:3.21.2:check (default-cli) < :pmd @ algorithms-daza-post1-u12 <<<
+[INFO] 
+[INFO] 
+[INFO] --- pmd:3.21.2:check (default-cli) @ algorithms-daza-post1-u12 ---
+[INFO] PMD version: 6.55.0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.408 s
+[INFO] Finished at: 2026-05-19T11:31:40-05:00
+[INFO] ------------------------------------------------------------------------

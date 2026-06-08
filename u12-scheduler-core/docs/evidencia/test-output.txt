@@ -1,0 +1,86 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------< co.edu.unbosque:algorithms-daza-post1-u12 >--------------
+[INFO] Building algorithms-daza-post1-u12 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.11:prepare-agent (default) @ algorithms-daza-post1-u12 ---
+[INFO] argLine set to "-javaagent:C:\\Users\\HeberYesid\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.11\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\Users\\HeberYesid\\Desktop\\Universidad Trabajos\\U algoritmos\\soluciones\\Post\\algorithms-daza-post1-u12\\target\\jacoco.exec"
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ algorithms-daza-post1-u12 ---
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ algorithms-daza-post1-u12 ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ algorithms-daza-post1-u12 ---
+[INFO] Copying 0 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ algorithms-daza-post1-u12 ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ algorithms-daza-post1-u12 ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running co.edu.unbosque.scheduler.domain.service.SchedulerSimulationServiceTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.233 s -- in co.edu.unbosque.scheduler.domain.service.SchedulerSimulationServiceTest
+[INFO] Running co.edu.unbosque.scheduler.domain.service.SchedulerSimulationPropertiesTest
+timestamp = 2026-05-19T11:31:37.128616300, SchedulerSimulationPropertiesTest:solve completesAllProcesses forRandomWorkloads = 
+                              |-----------------------jqwik-----------------------
+tries = 80                    | # of calls to property
+checks = 80                   | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 80         | # of all combined edge cases
+edge-cases#tried = 10         | # of edge cases tried in current run
+seed = 7926330754090049987    | random seed to reproduce generated values
+
+
+timestamp = 2026-05-19T11:31:37.157745300, SchedulerSimulationPropertiesTest:solve keepsWaitingTimesNonNegative = 
+                              |-----------------------jqwik-----------------------
+tries = 80                    | # of calls to property
+checks = 80                   | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 80         | # of all combined edge cases
+edge-cases#tried = 9          | # of edge cases tried in current run
+seed = -742382984933290264    | random seed to reproduce generated values
+
+
+timestamp = 2026-05-19T11:31:37.178750800, SchedulerSimulationPropertiesTest:solve generatesPositiveTotalTicks = 
+                              |-----------------------jqwik-----------------------
+tries = 80                    | # of calls to property
+checks = 80                   | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 80         | # of all combined edge cases
+edge-cases#tried = 10         | # of edge cases tried in current run
+seed = 580277183612728471     | random seed to reproduce generated values
+
+
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.345 s -- in co.edu.unbosque.scheduler.domain.service.SchedulerSimulationPropertiesTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.11:report (report) @ algorithms-daza-post1-u12 ---
+[INFO] Loading execution data file C:\Users\HeberYesid\Desktop\Universidad Trabajos\U algoritmos\soluciones\Post\algorithms-daza-post1-u12\target\jacoco.exec
+[INFO] Analyzed bundle 'algorithms-daza-post1-u12' with 20 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.752 s
+[INFO] Finished at: 2026-05-19T11:31:37-05:00
+[INFO] ------------------------------------------------------------------------

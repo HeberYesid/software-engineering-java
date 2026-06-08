@@ -1,0 +1,5 @@
+Mutation testing U12Post2
+Target class: SchedulerSimulationService
+Mutation score: 79% (58/73)
+Line coverage on mutated class: 94% (113/120)
+Report: target/pit-reports/index.html

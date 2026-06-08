@@ -1,0 +1,616 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.baselineFifo",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 437.3246496356749,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 437.3246496356749,
+                "50.0" : 437.3246496356749,
+                "90.0" : 437.3246496356749,
+                "95.0" : 437.3246496356749,
+                "99.0" : 437.3246496356749,
+                "99.9" : 437.3246496356749,
+                "99.99" : 437.3246496356749,
+                "99.999" : 437.3246496356749,
+                "99.9999" : 437.3246496356749,
+                "100.0" : 437.3246496356749
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    437.3246496356749
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.baselineFifo",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 15.26064611286545,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 15.26064611286545,
+                "50.0" : 15.26064611286545,
+                "90.0" : 15.26064611286545,
+                "95.0" : 15.26064611286545,
+                "99.0" : 15.26064611286545,
+                "99.9" : 15.26064611286545,
+                "99.99" : 15.26064611286545,
+                "99.999" : 15.26064611286545,
+                "99.9999" : 15.26064611286545,
+                "100.0" : 15.26064611286545
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    15.26064611286545
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.baselineFifo",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "100000"
+        },
+        "primaryMetric" : {
+            "score" : 0.14850877365330797,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.14850877365330797,
+                "50.0" : 0.14850877365330797,
+                "90.0" : 0.14850877365330797,
+                "95.0" : 0.14850877365330797,
+                "99.0" : 0.14850877365330797,
+                "99.9" : 0.14850877365330797,
+                "99.99" : 0.14850877365330797,
+                "99.999" : 0.14850877365330797,
+                "99.9999" : 0.14850877365330797,
+                "100.0" : 0.14850877365330797
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    0.14850877365330797
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.baselineFifo",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "500000"
+        },
+        "primaryMetric" : {
+            "score" : 0.0029682059130614843,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.0029682059130614843,
+                "50.0" : 0.0029682059130614843,
+                "90.0" : 0.0029682059130614843,
+                "95.0" : 0.0029682059130614843,
+                "99.0" : 0.0029682059130614843,
+                "99.9" : 0.0029682059130614843,
+                "99.99" : 0.0029682059130614843,
+                "99.999" : 0.0029682059130614843,
+                "99.9999" : 0.0029682059130614843,
+                "100.0" : 0.0029682059130614843
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    0.0029682059130614843
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.baselinePriorityWithoutAging",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 533.2443946318772,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 533.2443946318772,
+                "50.0" : 533.2443946318772,
+                "90.0" : 533.2443946318772,
+                "95.0" : 533.2443946318772,
+                "99.0" : 533.2443946318772,
+                "99.9" : 533.2443946318772,
+                "99.99" : 533.2443946318772,
+                "99.999" : 533.2443946318772,
+                "99.9999" : 533.2443946318772,
+                "100.0" : 533.2443946318772
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    533.2443946318772
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.baselinePriorityWithoutAging",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 16.783719121103765,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 16.783719121103765,
+                "50.0" : 16.783719121103765,
+                "90.0" : 16.783719121103765,
+                "95.0" : 16.783719121103765,
+                "99.0" : 16.783719121103765,
+                "99.9" : 16.783719121103765,
+                "99.99" : 16.783719121103765,
+                "99.999" : 16.783719121103765,
+                "99.9999" : 16.783719121103765,
+                "100.0" : 16.783719121103765
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    16.783719121103765
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.baselinePriorityWithoutAging",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "100000"
+        },
+        "primaryMetric" : {
+            "score" : 0.18833335153889064,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.18833335153889064,
+                "50.0" : 0.18833335153889064,
+                "90.0" : 0.18833335153889064,
+                "95.0" : 0.18833335153889064,
+                "99.0" : 0.18833335153889064,
+                "99.9" : 0.18833335153889064,
+                "99.99" : 0.18833335153889064,
+                "99.999" : 0.18833335153889064,
+                "99.9999" : 0.18833335153889064,
+                "100.0" : 0.18833335153889064
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    0.18833335153889064
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.baselinePriorityWithoutAging",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "500000"
+        },
+        "primaryMetric" : {
+            "score" : 0.0029516418283493,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.0029516418283493,
+                "50.0" : 0.0029516418283493,
+                "90.0" : 0.0029516418283493,
+                "95.0" : 0.0029516418283493,
+                "99.0" : 0.0029516418283493,
+                "99.9" : 0.0029516418283493,
+                "99.99" : 0.0029516418283493,
+                "99.999" : 0.0029516418283493,
+                "99.9999" : 0.0029516418283493,
+                "100.0" : 0.0029516418283493
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    0.0029516418283493
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.mainAlgorithm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "1000"
+        },
+        "primaryMetric" : {
+            "score" : 928.2185856022435,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 928.2185856022435,
+                "50.0" : 928.2185856022435,
+                "90.0" : 928.2185856022435,
+                "95.0" : 928.2185856022435,
+                "99.0" : 928.2185856022435,
+                "99.9" : 928.2185856022435,
+                "99.99" : 928.2185856022435,
+                "99.999" : 928.2185856022435,
+                "99.9999" : 928.2185856022435,
+                "100.0" : 928.2185856022435
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    928.2185856022435
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.mainAlgorithm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "10000"
+        },
+        "primaryMetric" : {
+            "score" : 39.33839807923715,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 39.33839807923715,
+                "50.0" : 39.33839807923715,
+                "90.0" : 39.33839807923715,
+                "95.0" : 39.33839807923715,
+                "99.0" : 39.33839807923715,
+                "99.9" : 39.33839807923715,
+                "99.99" : 39.33839807923715,
+                "99.999" : 39.33839807923715,
+                "99.9999" : 39.33839807923715,
+                "100.0" : 39.33839807923715
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    39.33839807923715
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.mainAlgorithm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "100000"
+        },
+        "primaryMetric" : {
+            "score" : 0.35586027317186836,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.35586027317186836,
+                "50.0" : 0.35586027317186836,
+                "90.0" : 0.35586027317186836,
+                "95.0" : 0.35586027317186836,
+                "99.0" : 0.35586027317186836,
+                "99.9" : 0.35586027317186836,
+                "99.99" : 0.35586027317186836,
+                "99.999" : 0.35586027317186836,
+                "99.9999" : 0.35586027317186836,
+                "100.0" : 0.35586027317186836
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    0.35586027317186836
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "co.edu.unbosque.scheduler.benchmark.SchedulerBenchmark.mainAlgorithm",
+        "mode" : "thrpt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "C:\\Users\\HeberYesid\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-21.0.8.9-hotspot\\bin\\java.exe",
+        "jvmArgs" : [
+            "-javaagent:C:\\\\Users\\\\HeberYesid\\\\.m2\\\\repository\\\\org\\\\jacoco\\\\org.jacoco.agent\\\\0.8.11\\\\org.jacoco.agent-0.8.11-runtime.jar=destfile=C:\\\\Users\\\\HeberYesid\\\\Desktop\\\\Universidad Trabajos\\\\U algoritmos\\\\soluciones\\\\Post\\\\algorithms-daza-post2-u12\\\\target\\\\jacoco.exec"
+        ],
+        "jdkVersion" : "21.0.8",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.8+9-LTS",
+        "warmupIterations" : 1,
+        "warmupTime" : "200 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 1,
+        "measurementTime" : "200 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "n" : "500000"
+        },
+        "primaryMetric" : {
+            "score" : 0.007358299327725612,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 0.007358299327725612,
+                "50.0" : 0.007358299327725612,
+                "90.0" : 0.007358299327725612,
+                "95.0" : 0.007358299327725612,
+                "99.0" : 0.007358299327725612,
+                "99.9" : 0.007358299327725612,
+                "99.99" : 0.007358299327725612,
+                "99.999" : 0.007358299327725612,
+                "99.9999" : 0.007358299327725612,
+                "100.0" : 0.007358299327725612
+            },
+            "scoreUnit" : "ops/s",
+            "rawData" : [
+                [
+                    0.007358299327725612
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+        }
+    }
+]
+
+

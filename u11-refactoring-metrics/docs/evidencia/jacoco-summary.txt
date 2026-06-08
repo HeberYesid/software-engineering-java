@@ -1,0 +1,4 @@
+Cobertura global U11Post1
+Instruction coverage: 91.16% (639/701)
+Branch coverage: 65.67% (44/67)
+Line coverage: 88.28% (113/128)

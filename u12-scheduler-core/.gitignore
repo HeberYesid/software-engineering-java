@@ -1,0 +1,8 @@
+target/
+.jqwik-database
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+docs/evidencia/*.png

@@ -1,0 +1,4 @@
+target/
+out.log
+.jqwik-database/
+.jqwik-database
