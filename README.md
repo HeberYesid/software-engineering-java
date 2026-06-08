@@ -6,6 +6,7 @@ Ingeniería de software aplicada: testing, métricas de código, observabilidad,
 
 | Carpeta | Unidad | Descripción | Tema |
 |---------|--------|-------------|------|
+| `u1-tdd-inventory/` | Post2 U1 | TDD Inventory System (23/23 tests, trazabilidad matrix) | TDD |
 | `u9-parallel-pipeline/` | Post1 U9 | Parallel processing pipeline (Streams, CompletableFuture, ForkJoinPool) + JMH | Paralelismo |
 | `u10-property-testing/` | Post1 U10 | Property-Based Testing con jqwik (SortedList, ConsistentHashRing) | Testing propiedades |
 | `u11-refactoring-metrics/` | Post1 U11 | Refactoring metrics-driven (God Class → Strategy + Pipeline) + PMD + JaCoCo | Métricas, patrones |
